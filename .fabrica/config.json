@@ -11,6 +11,7 @@
     "servicos": [],
     "preparo": "npm ci"
   },
+  "verificacaoDaSessao": "npm run lint && npx tsc --noEmit",
   "protegidos": [
     ".fabrica/config.json",
     ".env*",
