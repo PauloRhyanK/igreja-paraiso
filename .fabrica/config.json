@@ -12,5 +12,5 @@
     "preparo": "npm ci"
   },
   "verificacaoDaSessao": "npm run lint && npx tsc --noEmit",
-  "protegidos": [".env*"]
+  "protegidos": [".env*", ".github/workflows/**"]
 }
