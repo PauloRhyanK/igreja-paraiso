@@ -12,9 +12,5 @@
     "preparo": "npm ci"
   },
   "verificacaoDaSessao": "npm run lint && npx tsc --noEmit",
-  "protegidos": [
-    ".fabrica/config.json",
-    ".env*",
-    ".github/**"
-  ]
+  "protegidos": [".env*", ".github/workflows/**"]
 }
